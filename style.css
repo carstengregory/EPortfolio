@@ -200,3 +200,29 @@ input:focus, textarea:focus, a:focus-visible, button:focus-visible { outline: 3p
 .grid.plain .card-body { padding-top: 26px; }
 
 .hero-tags { margin-top: 16px; }
+
+.brand-avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 2px solid var(--tint); }
+
+/* Highlighted "What I'm working toward" box */
+.panel { align-self: start; background: var(--soft); border: 1px solid var(--tint); border-left: 4px solid var(--navy); box-shadow: 0 12px 28px rgba(49,8,31,.06); }
+.panel.feature p:last-child { margin-bottom: 0; }
+
+/* Same highlighted look on every box */
+.highlights li, .tile, .card { background: var(--soft); border: 1px solid var(--tint); border-left: 4px solid var(--navy); box-shadow: 0 12px 28px rgba(49,8,31,.06); }
+.tile:hover { border-color: var(--tint); border-left-color: var(--navy-dark); background: #E7EAE4; }
+.card-visual { background: #fff; border-bottom: 1px solid var(--tint); }
+.major-line { background: #fff; border-left-color: var(--gold); }
+.card.soon .card-visual { background: repeating-linear-gradient(45deg, #FFFFFF 0 12px, #F4F5F2 12px 24px); }
+
+/* Home page bands for contrast */
+.band-soft { background: var(--soft); border-top: 1px solid var(--tint); border-bottom: 1px solid var(--tint); }
+section.block.band-soft, section.block.band-dark { padding: 56px 0 !important; }
+.hero.band-soft { border-top: 0; }
+.band-soft .tile { background: #fff; }
+.band-soft .tile:hover { background: #fff; box-shadow: 0 14px 30px rgba(49,8,31,.10); }
+.band-dark { background: var(--ink); }
+.band-dark .label { color: #DCE0D9; }
+.band-dark .stat { background: rgba(255,255,255,.06); border: 1px solid rgba(220,224,217,.18); border-left: 4px solid #A33A47; }
+.band-dark .stat strong { color: #fff; }
+.band-dark .stat span { color: #DCE0D9; }
+.band-dark ~ .next { border-top: 0; margin-top: 24px; }
