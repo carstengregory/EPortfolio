@@ -1,16 +1,17 @@
 /* Carsten Gregory — Professional E-Portfolio
    Look: law-firm classic meets clean modern. White, navy, serif headings. */
 :root {
-  --navy: #1F3A68;
-  --navy-dark: #162B4E;
-  --gold: #A8865A;
-  --ink: #1D2330;
-  --body: #3B4352;
-  --muted: #6A7280;
+  /* Palette: Grey Olive #808F85 · Charcoal #595959 · Deep Berry #6B0F1A · Midnight Violet #31081F · Alabaster Grey #DCE0D9 */
+  --navy: #6B0F1A;        /* Deep Berry: buttons, links, accents */
+  --navy-dark: #31081F;   /* Midnight Violet: hover */
+  --gold: #808F85;        /* Grey Olive: rules and borders */
+  --ink: #31081F;         /* Midnight Violet: headings */
+  --body: #3F3F3F;        /* Charcoal, slightly deepened for reading */
+  --muted: #595959;       /* Charcoal */
   --paper: #FFFFFF;
-  --soft: #F5F6F8;
-  --tint: #EEF2F8;
-  --line: #E3E6EB;
+  --soft: #EEF0EC;        /* light Alabaster */
+  --tint: #DCE0D9;        /* Alabaster Grey */
+  --line: #DCE0D9;
   --radius: 12px;
   --max: 1080px;
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -61,7 +62,7 @@ p { margin: 0 0 1em; }
 /* ---------- Home hero ---------- */
 .hero { padding: 72px 0 56px; }
 .hero-grid { display: grid; grid-template-columns: 1.35fr .85fr; gap: 64px; align-items: center; }
-.eyebrow { font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; color: var(--gold); margin-bottom: 14px; }
+.eyebrow { font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; color: var(--navy); margin-bottom: 14px; }
 .hero h1 span { color: var(--navy); }
 .headline { font-size: 1.25rem; color: var(--ink); margin-bottom: 6px; }
 .degree { color: var(--muted); margin-bottom: 26px; }
@@ -92,7 +93,7 @@ section.block + section.block { padding-top: 0; }
 .two-col { display: grid; grid-template-columns: 1.45fr 1fr; gap: 48px; }
 @media (max-width: 820px) { .two-col { grid-template-columns: 1fr; gap: 28px; } }
 .panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
-.label { text-transform: uppercase; letter-spacing: .12em; font-weight: 700; font-size: .78rem; color: var(--gold); margin-bottom: 8px; }
+.label { text-transform: uppercase; letter-spacing: .12em; font-weight: 700; font-size: .78rem; color: var(--navy); margin-bottom: 8px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
 .tags li { font-size: .8rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--tint); color: var(--navy); }
 
@@ -126,7 +127,7 @@ section.block + section.block { padding-top: 0; }
 .card-body p { margin: 0; font-size: .98rem; }
 .card-body .k { font-weight: 700; color: var(--ink); }
 .major-line { margin-top: auto; background: var(--soft); border-left: 3px solid var(--gold); padding: 12px 14px; border-radius: 0 8px 8px 0; font-size: .95rem; }
-.major-line .k { display: block; color: var(--gold); font-size: .74rem; text-transform: uppercase; letter-spacing: .12em; }
+.major-line .k { display: block; color: var(--navy); font-size: .74rem; text-transform: uppercase; letter-spacing: .12em; }
 .card-link { font-weight: 600; font-size: .95rem; }
 .card.soon .card-visual { background: repeating-linear-gradient(45deg, #F5F6F8 0 12px, #EEF0F3 12px 24px); }
 .soon-badge { display: inline-block; background: var(--tint); color: var(--navy); font-weight: 700; font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; padding: 4px 10px; border-radius: 6px; width: fit-content; }
@@ -178,7 +179,7 @@ section.block + section.block { padding-top: 0; }
 form { display: grid; gap: 14px; }
 label { font-weight: 600; font-size: .95rem; display: grid; gap: 6px; color: var(--ink); }
 input, textarea { font: inherit; padding: 11px 14px; border-radius: 8px; border: 1px solid #C9CDD5; background: #fff; color: var(--ink); }
-input:focus, textarea:focus, a:focus-visible, button:focus-visible { outline: 3px solid rgba(31,58,104,.35); outline-offset: 2px; }
+input:focus, textarea:focus, a:focus-visible, button:focus-visible { outline: 3px solid rgba(107,15,26,.35); outline-offset: 2px; }
 
 /* ---------- Next-page link ---------- */
 .next { border-top: 1px solid var(--line); margin-top: 8px; padding: 32px 0 8px; }
@@ -193,3 +194,9 @@ input:focus, textarea:focus, a:focus-visible, button:focus-visible { outline: 3p
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 
 .todo { background: #FFF3A8; color: #1D2330; padding: 0 4px; border-radius: 4px; }
+
+/* Cards without pictures (Experience, Business & Law) */
+.grid.plain .card-visual { display: none; }
+.grid.plain .card-body { padding-top: 26px; }
+
+.hero-tags { margin-top: 16px; }
